@@ -1,0 +1,8 @@
+.vs/
+DerivedDataCache/
+Intermediate/
+Saved/
+Binaries/
+Build/
+*.sln
+*.suo
